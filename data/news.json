@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-29T23:50:45.295Z",
-  "collectedAt": "2026-11-29T23:50:45.296Z",
-  "durationMs": 20579,
+  "updatedAt": "2026-11-30T07:18:04.932Z",
+  "collectedAt": "2026-11-30T07:18:04.932Z",
+  "durationMs": 26478,
   "source": "nz-politics-workers-collection/news",
   "count": 120,
   "images": 120,
   "errors": [
     {
-      "error": "HTTP 500 for https://api.worldnewsapi.com/search-news?source-countries=nz&language=en&number=50&text=politics%20OR%20parliament%20OR%20minister&api-key=25fe4e65084d43f7904a1682bf11bb66"
+      "error": "proxy HTTP 403"
     },
     {
       "error": "proxy HTTP 403"
