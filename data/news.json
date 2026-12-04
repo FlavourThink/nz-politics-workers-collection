@@ -1,11 +1,15 @@
 {
-  "updatedAt": "2026-12-03T17:10:47.021Z",
-  "collectedAt": "2026-12-03T17:10:47.022Z",
-  "durationMs": 21939,
+  "updatedAt": "2026-12-04T09:33:43.730Z",
+  "collectedAt": "2026-12-04T09:33:43.730Z",
+  "durationMs": 20481,
   "source": "nz-politics-workers-collection/news",
   "count": 120,
   "images": 120,
-  "errors": [],
+  "errors": [
+    {
+      "error": "proxy HTTP 403"
+    }
+  ],
   "feedsTried": 12,
   "articles": [
     {
@@ -1199,12 +1203,12 @@
       "politicalLikely": true
     },
     {
-      "title": "Prime Minister's Office failed to meet legal obligations to keep accurate records for official information",
-      "description": "",
-      "url": "https://www.rnz.co.nz/news/political/2956080/prime-minister-s-office-failed-to-meet-legal-obligations-to-keep-accurate-records-for-official-information",
-      "source": "RNZ",
-      "publishedAt": "Wed, 02 Dec 2026 17:54:38 +1300",
-      "image": "https://media.rnztools.nz/rnz/image/upload/s--zJ0o5Z2M--/t_tohu-badge-facebook/f_auto/q_auto/4LAZ7IF_0O9A2013_jpg",
+      "title": "McSkimming scandal prompts updated guidance on police relationships - NZ Herald",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ3dqcWRMMkJKamVoWk9NTXpNTUlUa0tROXU0OXNpWGhKb0prLTE5RjY4RTJOX1VMMDVEcGF2T2VzNC04THBhaDY0OFJRV2lqU3RDRm80cUpEQllkZFNHUC00VHNDaElYTUZSVUFES2xRdEdvdDRscnBKaF9ZUWplT2hBd3JXY2R4a0pudlRYWW40U1RERkVyRklNMlFSNGlHV2JyWlZPOHNsbTliOHRmZnA3UERrbXNSYy1fWnk4YjVmQXZ1YS1menhhSGMyc1R0b3I5MVBwMWs4ZnFT?oc=5\" target=\"_blank\"&gt;McSkimming scandal prompt",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ3dqcWRMMkJKamVoWk9NTXpNTUlUa0tROXU0OXNpWGhKb0prLTE5RjY4RTJOX1VMMDVEcGF2T2VzNC04THBhaDY0OFJRV2lqU3RDRm80cUpEQllkZFNHUC00VHNDaElYTUZSVUFES2xRdEdvdDRscnBKaF9ZUWplT2hBd3JXY2R4a0pudlRYWW40U1RERkVyRklNMlFSNGlHV2JyWlZPOHNsbTliOHRmZnA3UERrbXNSYy1fWnk4YjVmQXZ1YS1menhhSGMyc1R0b3I5MVBwMWs4ZnFT?oc=5",
+      "source": "NZ Herald",
+      "publishedAt": "Wed, 02 Dec 2026 18:30:56 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
     }
