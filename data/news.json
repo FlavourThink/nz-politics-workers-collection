@@ -1,17 +1,11 @@
 {
-  "updatedAt": "2026-12-09T03:31:10.644Z",
-  "collectedAt": "2026-12-09T03:31:10.644Z",
-  "durationMs": 21152,
+  "updatedAt": "2026-12-09T20:19:03.987Z",
+  "collectedAt": "2026-12-09T20:19:03.987Z",
+  "durationMs": 60854,
   "source": "nz-politics-workers-collection/news",
   "count": 120,
   "images": 120,
   "errors": [
-    {
-      "error": "proxy HTTP 403"
-    },
-    {
-      "error": "proxy HTTP 403"
-    },
     {
       "error": "proxy HTTP 403"
     }
@@ -1213,7 +1207,7 @@
       "description": "",
       "url": "https://www.rnz.co.nz/news/political/3120235/christopher-luxon-blasts-tone-deaf-family-travel-perk-for-mps",
       "source": "RNZ",
-      "publishedAt": "Wed, 09 Dec 2026 16:21:54 +1300",
+      "publishedAt": "Wed, 09 Dec 2026 22:56:50 +1300",
       "image": "https://media.rnztools.nz/rnz/image/upload/s--Y7Qcx5nT--/t_tohu-badge-facebook/f_auto/q_auto/4JIH0FK_IMG_5525_jpg",
       "via": "rss",
       "politicalLikely": true
