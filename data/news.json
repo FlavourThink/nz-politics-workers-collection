@@ -1,11 +1,17 @@
 {
-  "updatedAt": "2026-12-08T17:55:50.129Z",
-  "collectedAt": "2026-12-08T17:55:50.129Z",
-  "durationMs": 20374,
+  "updatedAt": "2026-12-09T03:31:10.644Z",
+  "collectedAt": "2026-12-09T03:31:10.644Z",
+  "durationMs": 21152,
   "source": "nz-politics-workers-collection/news",
   "count": 120,
   "images": 120,
   "errors": [
+    {
+      "error": "proxy HTTP 403"
+    },
+    {
+      "error": "proxy HTTP 403"
+    },
     {
       "error": "proxy HTTP 403"
     }
@@ -1203,12 +1209,12 @@
       "politicalLikely": true
     },
     {
-      "title": "McSkimming scandal prompts updated guidance on police relationships - NZ Herald",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ3dqcWRMMkJKamVoWk9NTXpNTUlUa0tROXU0OXNpWGhKb0prLTE5RjY4RTJOX1VMMDVEcGF2T2VzNC04THBhaDY0OFJRV2lqU3RDRm80cUpEQllkZFNHUC00VHNDaElYTUZSVUFES2xRdEdvdDRscnBKaF9ZUWplT2hBd3JXY2R4a0pudlRYWW40U1RERkVyRklNMlFSNGlHV2JyWlZPOHNsbTliOHRmZnA3UERrbXNSYy1fWnk4YjVmQXZ1YS1menhhSGMyc1R0b3I5MVBwMWs4ZnFT?oc=5\" target=\"_blank\"&gt;McSkimming scandal prompt",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ3dqcWRMMkJKamVoWk9NTXpNTUlUa0tROXU0OXNpWGhKb0prLTE5RjY4RTJOX1VMMDVEcGF2T2VzNC04THBhaDY0OFJRV2lqU3RDRm80cUpEQllkZFNHUC00VHNDaElYTUZSVUFES2xRdEdvdDRscnBKaF9ZUWplT2hBd3JXY2R4a0pudlRYWW40U1RERkVyRklNMlFSNGlHV2JyWlZPOHNsbTliOHRmZnA3UERrbXNSYy1fWnk4YjVmQXZ1YS1menhhSGMyc1R0b3I5MVBwMWs4ZnFT?oc=5",
-      "source": "NZ Herald",
-      "publishedAt": "Wed, 02 Dec 2026 18:30:56 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title": "Christopher Luxon blasts 'tone deaf' family travel perk for MPs",
+      "description": "",
+      "url": "https://www.rnz.co.nz/news/political/3120235/christopher-luxon-blasts-tone-deaf-family-travel-perk-for-mps",
+      "source": "RNZ",
+      "publishedAt": "Wed, 09 Dec 2026 16:21:54 +1300",
+      "image": "https://media.rnztools.nz/rnz/image/upload/s--Y7Qcx5nT--/t_tohu-badge-facebook/f_auto/q_auto/4JIH0FK_IMG_5525_jpg",
       "via": "rss",
       "politicalLikely": true
     }
