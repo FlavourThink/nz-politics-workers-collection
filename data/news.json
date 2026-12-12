@@ -1,11 +1,20 @@
 {
-  "updatedAt": "2026-12-11T23:05:03.424Z",
-  "collectedAt": "2026-12-11T23:05:03.424Z",
-  "durationMs": 43035,
+  "updatedAt": "2026-12-12T14:15:16.818Z",
+  "collectedAt": "2026-12-12T14:15:16.818Z",
+  "durationMs": 30388,
   "source": "nz-politics-workers-collection/news",
   "count": 120,
   "images": 120,
   "errors": [
+    {
+      "error": "proxy HTTP 403"
+    },
+    {
+      "error": "proxy HTTP 403"
+    },
+    {
+      "error": "proxy HTTP 403"
+    },
     {
       "error": "proxy HTTP 403"
     }
