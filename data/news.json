@@ -1,20 +1,11 @@
 {
-  "updatedAt": "2026-12-12T14:15:16.818Z",
-  "collectedAt": "2026-12-12T14:15:16.818Z",
-  "durationMs": 30388,
+  "updatedAt": "2026-12-13T05:53:10.054Z",
+  "collectedAt": "2026-12-13T05:53:10.054Z",
+  "durationMs": 28030,
   "source": "nz-politics-workers-collection/news",
   "count": 120,
   "images": 120,
   "errors": [
-    {
-      "error": "proxy HTTP 403"
-    },
-    {
-      "error": "proxy HTTP 403"
-    },
-    {
-      "error": "proxy HTTP 403"
-    },
     {
       "error": "proxy HTTP 403"
     }
@@ -812,6 +803,16 @@
       "politicalLikely": true
     },
     {
+      "title": "Departing MPs' advice for parliament's new kids on the block - The Spinoff",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPSlF6YU1MYmhrNWpfblE3M3BabG52MFRfZ1l5ejlsWHJNT2FjSTFhNHhCUDRwSDVCLWJQYjdla3hfcmZRRW9hT2I2RDRrazIxUzNzUXVVTUYySUx6bmIxbjY3MVlZRENUdG9FZUtQNXFNVUpWYkM4ZjlXaTdjYXhGNzY2Vm1UcG9FNlZaNWhvWWlWSERPNk00d1BGTjVrSE1xS3NFSHl3?oc=5\" target=\"_blank\"&gt;Departing MPs' advice for parliament's new kids on the block&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;fon",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSlF6YU1MYmhrNWpfblE3M3BabG52MFRfZ1l5ejlsWHJNT2FjSTFhNHhCUDRwSDVCLWJQYjdla3hfcmZRRW9hT2I2RDRrazIxUzNzUXVVTUYySUx6bmIxbjY3MVlZRENUdG9FZUtQNXFNVUpWYkM4ZjlXaTdjYXhGNzY2Vm1UcG9FNlZaNWhvWWlWSERPNk00d1BGTjVrSE1xS3NFSHl3?oc=5",
+      "source": "The Spinoff",
+      "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "via": "rss",
+      "politicalLikely": true
+    },
+    {
       "title": "Injuries mount for under fire All Blacks with Will Jordan heading home",
       "description": "",
       "url": "https://www.rnz.co.nz/news/sport/2768400/injuries-mount-for-under-fire-all-blacks-with-will-jordan-heading-home",
@@ -847,16 +848,6 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPelA0T1dtUjNkRm92TFE4azJlU1pIUVo2b2dtV3hBaVdiZmxCbXZIcG1OMHVOVnRCZHNGdVpDUVhOUURJbERqeW9aMmZydWg2N1NIS1NINzBlcjM3eTB3X2xJSWRsQVpnREJJTVVpYzhORTNsUGMtWUtUcmZ6di1NaDJKTnNwYWdhTUxYcW56OHR0QWJ6U2VxR21XeU0?oc=5",
       "source": "Stuff",
       "publishedAt": "Wed, 25 Nov 2026 04:33:30 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "via": "rss",
-      "politicalLikely": true
-    },
-    {
-      "title": "Departing MPs' advice for parliament's new kids on the block - The Spinoff",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPSlF6YU1MYmhrNWpfblE3M3BabG52MFRfZ1l5ejlsWHJNT2FjSTFhNHhCUDRwSDVCLWJQYjdla3hfcmZRRW9hT2I2RDRrazIxUzNzUXVVTUYySUx6bmIxbjY3MVlZRENUdG9FZUtQNXFNVUpWYkM4ZjlXaTdjYXhGNzY2Vm1UcG9FNlZaNWhvWWlWSERPNk00d1BGTjVrSE1xS3NFSHl3?oc=5\" target=\"_blank\"&gt;Departing MPs' advice for parliament's new kids on the block&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;fon",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSlF6YU1MYmhrNWpfblE3M3BabG52MFRfZ1l5ejlsWHJNT2FjSTFhNHhCUDRwSDVCLWJQYjdla3hfcmZRRW9hT2I2RDRrazIxUzNzUXVVTUYySUx6bmIxbjY3MVlZRENUdG9FZUtQNXFNVUpWYkM4ZjlXaTdjYXhGNzY2Vm1UcG9FNlZaNWhvWWlWSERPNk00d1BGTjVrSE1xS3NFSHl3?oc=5",
-      "source": "The Spinoff",
-      "publishedAt": "Wed, 25 Nov 2026 04:32:48 GMT",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
