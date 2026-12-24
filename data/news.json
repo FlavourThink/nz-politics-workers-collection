@@ -1,11 +1,15 @@
 {
-  "updatedAt": "2026-12-23T20:29:47.901Z",
-  "collectedAt": "2026-12-23T20:29:47.901Z",
-  "durationMs": 23397,
+  "updatedAt": "2026-12-24T01:15:14.767Z",
+  "collectedAt": "2026-12-24T01:15:14.767Z",
+  "durationMs": 30451,
   "source": "nz-politics-workers-collection/news",
   "count": 120,
   "images": 120,
-  "errors": [],
+  "errors": [
+    {
+      "error": "proxy HTTP 403"
+    }
+  ],
   "feedsTried": 12,
   "articles": [
     {
@@ -1079,6 +1083,56 @@
       "politicalLikely": true
     },
     {
+      "title": "Christopher Luxon on why coalition deal couldn’t be done by Christmas - Stuff",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWS1KNjFyN1E5QlFXTHZ3aEdGdGNmWFpMbXFTdFQyZ21EZ1ZZcWRsYnpyeHp5eW9TT055S1FzcFhReHY1ZzNMYW53NkRxUE9fUEkxLUNEamR3dEJONlE5SDUteHFqUUR0RkJheUp0QVNHWUZUNlFDWjY3NU5nYTQyTS1DYlk4ckpnMW9iZWNyN1luUFhuc3RQYldfeDg3d1JnSDNSNDIxZnk?oc=5\" target=\"_blank\"&gt;Christopher Luxon on why coalition deal couldn’t be done by Christmas&lt;/a&gt;&amp;nbsp;&amp;",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWS1KNjFyN1E5QlFXTHZ3aEdGdGNmWFpMbXFTdFQyZ21EZ1ZZcWRsYnpyeHp5eW9TT055S1FzcFhReHY1ZzNMYW53NkRxUE9fUEkxLUNEamR3dEJONlE5SDUteHFqUUR0RkJheUp0QVNHWUZUNlFDWjY3NU5nYTQyTS1DYlk4ckpnMW9iZWNyN1luUFhuc3RQYldfeDg3d1JnSDNSNDIxZnk?oc=5",
+      "source": "Stuff",
+      "publishedAt": "Wed, 23 Dec 2026 23:13:04 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "via": "rss",
+      "politicalLikely": true
+    },
+    {
+      "title": "‘We don’t have a deal yet’: Christopher Luxon says almost 600 policies worked through but no final agreements - The Post NZ",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWZVVUk4NjAtQXFIb2hjaU1RcGd3N2RGR1VYZXF6WFdnQlE5Nlk4NVpTcUFYYy15SjdqRjJVVTJrNDJwck5KVjl6Y18tOEFhYlA1WWlDQ2V0aFdtRnV6bGJERlN6RHM1RHRZRl91SjdmTGFHbEZzSW1RSzU4ZDFacWx1czRoWDFHaU1rTXUtMWl4bDlEMnVtQzJIQXlzQ3Z3RUFtR0VDR2lETjBmU0FpSEhQRkJjSDNmS09yaFdWM2xKR3B0MGhOdUpPMzJUenlqcm4wWTRxWU5MMkRT?oc=5\" target=\"_blank\"&gt;‘We don’t have a deal yet",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWZVVUk4NjAtQXFIb2hjaU1RcGd3N2RGR1VYZXF6WFdnQlE5Nlk4NVpTcUFYYy15SjdqRjJVVTJrNDJwck5KVjl6Y18tOEFhYlA1WWlDQ2V0aFdtRnV6bGJERlN6RHM1RHRZRl91SjdmTGFHbEZzSW1RSzU4ZDFacWx1czRoWDFHaU1rTXUtMWl4bDlEMnVtQzJIQXlzQ3Z3RUFtR0VDR2lETjBmU0FpSEhQRkJjSDNmS09yaFdWM2xKR3B0MGhOdUpPMzJUenlqcm4wWTRxWU5MMkRT?oc=5",
+      "source": "The Post",
+      "publishedAt": "Wed, 23 Dec 2026 23:02:40 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "via": "rss",
+      "politicalLikely": true
+    },
+    {
+      "title": "Dame Jacinda Ardern offers Robert Irwin a sweet deal in age-old pavlova debate - 1News",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQODhmRUwtbGtZa3UxZUJSREFoMmozdWVVLVV2bElaT2tvT19rNDNnQ3IyQWctejVJb0RSRlNUSFVRWXdBNlp6ZzZJbGpUTnBCVElzaGswZThNX2tycFhWRVIzeW5vUzZwY3E0SE5LbHQ3bExrR0hEa1ZIQVVoZ1VDdGlwUmQ5ZTdTMnNZZkoyU0xXbTJSc0U4dzlqeHFMODF1MFVUUkxZRVpvWV9tbGV6VnNsaDk?oc=5\" target=\"_blank\"&gt;Dame Jacinda Ardern offers Robert Irwin a sweet deal in age-old pavlova debate",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQODhmRUwtbGtZa3UxZUJSREFoMmozdWVVLVV2bElaT2tvT19rNDNnQ3IyQWctejVJb0RSRlNUSFVRWXdBNlp6ZzZJbGpUTnBCVElzaGswZThNX2tycFhWRVIzeW5vUzZwY3E0SE5LbHQ3bExrR0hEa1ZIQVVoZ1VDdGlwUmQ5ZTdTMnNZZkoyU0xXbTJSc0U4dzlqeHFMODF1MFVUUkxZRVpvWV9tbGV6VnNsaDk?oc=5",
+      "source": "1News",
+      "publishedAt": "Wed, 23 Dec 2026 22:45:04 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "via": "rss",
+      "politicalLikely": true
+    },
+    {
+      "title": "Green MP Benjamin Doyle to miss start of week at Parliament following death threats - NZ Herald",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYmh4a0pZSHpOd0pmZnBTYWNVaVB0WFVLa3NVMzRFRlR3dmQyZVNLNlg0eHFHUFNOd0NuX3ItQzdoaUFVWE5EU284aUFUQkhmdml2RHRqekV5OTBNc1ZiRG5mRk05UWFYanF4VkNndGVMTkZDMzBSR0dCUTdXTEsxY2c3ckxYeHYxS094UEdqZFZpODdWSGVvLWk4T1R5ZUNiSTVxYUQ0bmFlak9xNFdlY1VOTEdvZ2RNYjdRWk1hNXFPOTEtZGIzbExYNE00Z1JrOXpUcjA4ZHo1ZnZjSjE1aHBLOTI0TUxmbWFWaVZB?oc=5\" target=\"_blank\"&gt;G",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYmh4a0pZSHpOd0pmZnBTYWNVaVB0WFVLa3NVMzRFRlR3dmQyZVNLNlg0eHFHUFNOd0NuX3ItQzdoaUFVWE5EU284aUFUQkhmdml2RHRqekV5OTBNc1ZiRG5mRk05UWFYanF4VkNndGVMTkZDMzBSR0dCUTdXTEsxY2c3ckxYeHYxS094UEdqZFZpODdWSGVvLWk4T1R5ZUNiSTVxYUQ0bmFlak9xNFdlY1VOTEdvZ2RNYjdRWk1hNXFPOTEtZGIzbExYNE00Z1JrOXpUcjA4ZHo1ZnZjSjE1aHBLOTI0TUxmbWFWaVZB?oc=5",
+      "source": "NZ Herald",
+      "publishedAt": "Wed, 23 Dec 2026 21:08:22 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "via": "rss",
+      "politicalLikely": true
+    },
+    {
+      "title": "Government negotiators go home for Christmas, leaving Christopher Luxon alone - Stuff",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQeWliQTlOdGlwblFySFBKUF8yVXg0M1FxODRGaWNuWDV1cndndXg0MnVIQmp0V2JjcFhKRWJLVHR3aXJZeXJETWg1aVZDbTY0aGt2dHVqa04xamFXM2xnaXpQRGd1TXBONTVwOVlzV0NwVENLbDMtc004b21HWlc3cmN0TEF1SjR5WGgtaVpNbWxJbWd5MWZtRmJnSkNua1J1cGd6VndjQzdIOGZDMnNnU09YZDY3dw?oc=5\" target=\"_blank\"&gt;Government negotiators go home for Christmas, leaving Christopher Luxon alo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeWliQTlOdGlwblFySFBKUF8yVXg0M1FxODRGaWNuWDV1cndndXg0MnVIQmp0V2JjcFhKRWJLVHR3aXJZeXJETWg1aVZDbTY0aGt2dHVqa04xamFXM2xnaXpQRGd1TXBONTVwOVlzV0NwVENLbDMtc004b21HWlc3cmN0TEF1SjR5WGgtaVpNbWxJbWd5MWZtRmJnSkNua1J1cGd6VndjQzdIOGZDMnNnU09YZDY3dw?oc=5",
+      "source": "Stuff",
+      "publishedAt": "Wed, 23 Dec 2026 20:19:10 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "via": "rss",
+      "politicalLikely": true
+    },
+    {
       "title": "'We should have started sooner': Seymour's coalition talks regret as Christmas looms without deal - NZ Herald",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMimwJBVV95cUxPeTRRRnkxNzVNektsQ0hreVA3ZERhZ2hEMU5md09lTWp4dkhKbE0xZzNaSmZjendMRFM5SjJxZVNaMDFoSHZVb3kyZVBNY1dZVXlEa3p4bmhOYzJ5QldhdjZEMmxiSHJnVTA2emxmOEtJLXV5bTlrbzNNcEJKeWRZLThFa0dfWVBNTDhkVzM5bWdBNzBaWGZPcmttcnpZQXZ1LU1FTmp2S05wLW1WWUNxaEFuZC1BazV1SFlXZ0U4eGs3V2xmZFp6c2xpcnZGdTZfTFM0T1pfb1RQa2Y0X1JVZ1l2aG5ERGJrb3BobU9wZjJuWjZhZjVaSU5zM3IycmtZSU5",
       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPeTRRRnkxNzVNektsQ0hreVA3ZERhZ2hEMU5md09lTWp4dkhKbE0xZzNaSmZjendMRFM5SjJxZVNaMDFoSHZVb3kyZVBNY1dZVXlEa3p4bmhOYzJ5QldhdjZEMmxiSHJnVTA2emxmOEtJLXV5bTlrbzNNcEJKeWRZLThFa0dfWVBNTDhkVzM5bWdBNzBaWGZPcmttcnpZQXZ1LU1FTmp2S05wLW1WWUNxaEFuZC1BazV1SFlXZ0U4eGs3V2xmZFp6c2xpcnZGdTZfTFM0T1pfb1RQa2Y0X1JVZ1l2aG5ERGJrb3BobU9wZjJuWjZhZjVaSU5zM3IycmtZSU54ZXdoVGlobFg3MENXN1BnQVpPWDJXNVg4?oc=5",
@@ -1094,6 +1148,16 @@
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNd1NTeUhHNTFDV0NLNUVnMWtza0p1SjNSS21NZnVLY1dMdm5pSVBreEgzdGJmdlJ4bGVUUVJYenV2WjJlNEVhd3dBMjVKd29NQnF6dk5temhKY1J5QlhrQmFmSVVZbElWQTh1WThsSjg3bUI3NF9zYzFLcXo1cFR4TGU5NV9rME5UVV8yazloQjhJdTFDVng1S09MT21MNFBRU0RueU5iZEhKMjlYM2daZkVQZWhSWWdoQ28tMDQ4d2FndjZNRTgyRGZBWFJyem9sSHMyUUxnMkNIZVF4dWt6TjBvamwwSWJ1Smp6b050T25qWHF5SHc?oc=5",
       "source": "NZ Herald",
       "publishedAt": "Wed, 23 Dec 2026 07:38:53 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "via": "rss",
+      "politicalLikely": true
+    },
+    {
+      "title": "Reprieve, not absolution, for Auckland mayor Wayne Brown as investigation begins - The Post NZ",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxORlA2UDNVdEFycV91dkZqZHVCMTlXTTN4VUsyNmkzejRPeWhvNGV5UmR2SnVYOGhaTGJUUW9YdHFNR3MxWVRYNUxic05fTVR4Snhwc1FIUGhYWWxiWERQTXYtLXQwUnhvT1pKRXU3S1E5LXBuLWpQRE95NmhLNlV1M3lmX01xTEU5cEEzMlI2LXdMRVJCR1lRdThmNlNfN01pcXg1R3VKYzN1SWtNX1pILXdmdkxwQQ?oc=5\" target=\"_blank\"&gt;Reprieve, not absolution, for Auckland mayor Wayne Brown as investigation b",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORlA2UDNVdEFycV91dkZqZHVCMTlXTTN4VUsyNmkzejRPeWhvNGV5UmR2SnVYOGhaTGJUUW9YdHFNR3MxWVRYNUxic05fTVR4Snhwc1FIUGhYWWxiWERQTXYtLXQwUnhvT1pKRXU3S1E5LXBuLWpQRE95NmhLNlV1M3lmX01xTEU5cEEzMlI2LXdMRVJCR1lRdThmNlNfN01pcXg1R3VKYzN1SWtNX1pILXdmdkxwQQ?oc=5",
+      "source": "The Post",
+      "publishedAt": "Wed, 23 Dec 2026 04:28:01 GMT",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
@@ -1144,66 +1208,6 @@
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPcFNZMjRKX05BR3RhSDl1cHlWTjZxc01saWQ4RHR6bE1pSl85TXYwQk44TEpyWEl1Nkd3RjFMR0NPMEZHa09SYXZZZHN6a3lzZk1XbU9JVk9lVVBkX05OSUE2X1FKbHRLdS1FN2NDWmE2QWF5Vld0Z2xXRjhwaDU0YXJCWU4wakZZemg3dzg0dnVGekZENmtLWTE4Y3dhTm9fRnRQTThsLW1Vcm9HeVVfWHVGcHJ4d1dfaTZiUWNUY1ZNZTJGVGlyY0I1aW4xdVlZX29iTWtXVV8wSEh3S2E1NzJBN2kwZTJqYWdIZWltMjhzSHNqR3RkempNLXZVYmxHcUdVNjgzd1BuOXhOVWREenZSdzliQkRr?oc=5",
       "source": "NZ Herald",
       "publishedAt": "Wed, 21 Oct 2026 22:02:56 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "via": "rss",
-      "politicalLikely": true
-    },
-    {
-      "title": "Mother explains child’s actions after he lands a punch on the Christopher Luxon - Stuff",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQNWRBaEZ4OFU2YmhCaGxRUTE4TFE3V1JaSHpOTDVzZFF6YXZ4S2EzYTBlTXJqdWdYOUcwbGVOLWo0QzJTcGlwMmNSdTdnUzF6Z2VYWjR1cUFWd0wzWTEzekhteGJEa0xzVTVvS0d2ZkFpZ1VQSjlzcUthSUxRTkN5WHpCV1ZKQjZneElCZGwwak00WnpCOUExNEFmeVNzS2RlV2owb0hGVGN4clNCdzM3cUFB?oc=5\" target=\"_blank\"&gt;Mother explains child’s actions after he lands a punch on the Christopher Luxon&l",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNWRBaEZ4OFU2YmhCaGxRUTE4TFE3V1JaSHpOTDVzZFF6YXZ4S2EzYTBlTXJqdWdYOUcwbGVOLWo0QzJTcGlwMmNSdTdnUzF6Z2VYWjR1cUFWd0wzWTEzekhteGJEa0xzVTVvS0d2ZkFpZ1VQSjlzcUthSUxRTkN5WHpCV1ZKQjZneElCZGwwak00WnpCOUExNEFmeVNzS2RlV2owb0hGVGN4clNCdzM3cUFB?oc=5",
-      "source": "Stuff",
-      "publishedAt": "Wed, 21 Oct 2026 21:28:40 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "via": "rss",
-      "politicalLikely": true
-    },
-    {
-      "title": "Luxon’s rural roadshow: Western Bay, Edgecumbe farmers hear election pitch - NZ Herald",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUnd0VVE3Qmw1MXJDOE1KclZhYV9VS0d2dGJScG5nZFdPOERlUXdaVUdXVEluLW1faXkxWDJrbnVKX0gyaG9iaTR1cnNpYzRCS0xTT05TR0lCVGJweHpGT25QV1l0cWo5MWxyZXUzRjl3a1FqSUV0aWU2SFJJb0FnTU9QSTF0M2stQ0RHbWdvNG9WOElKemNrR1c0dUVjbHc0Y183S1FyNUhGZUJRY2pxYUotalJYYWx5UTRObmtESXVJU3JhVC1xUkgxbzlLckR1SkdhMV9TMkpFNXpVR01rWW5mREVZQjBk?oc=5\" target=\"_blank\"&gt;Luxon’s r",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUnd0VVE3Qmw1MXJDOE1KclZhYV9VS0d2dGJScG5nZFdPOERlUXdaVUdXVEluLW1faXkxWDJrbnVKX0gyaG9iaTR1cnNpYzRCS0xTT05TR0lCVGJweHpGT25QV1l0cWo5MWxyZXUzRjl3a1FqSUV0aWU2SFJJb0FnTU9QSTF0M2stQ0RHbWdvNG9WOElKemNrR1c0dUVjbHc0Y183S1FyNUhGZUJRY2pxYUotalJYYWx5UTRObmtESXVJU3JhVC1xUkgxbzlLckR1SkdhMV9TMkpFNXpVR01rWW5mREVZQjBk?oc=5",
-      "source": "NZ Herald",
-      "publishedAt": "Wed, 21 Oct 2026 18:30:14 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "via": "rss",
-      "politicalLikely": true
-    },
-    {
-      "title": "Labour criticises National’s jobs for mates, but won’t commit to stopping it - Stuff",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNzZsalFsUFlZVjRMMzBZTnJzMFVGbmNIQUlfMzFDTW1Nel9SbnpScFVrWnRZelNQeUdzQ1FkeTRPWnJfSnlGTDJ5VHRvVVBrajFBeTJ2ZXFGMjZKWDdtRHZ2cmk3V3FZZmNWNTg0TEw4UTRuN2d2Y2QtMTBKV0pHcXQxYUZNWGQ3cHFnNUxCay1kaWd3Umk0ajkzQlNaeDVaM1pQU0FTMWE?oc=5\" target=\"_blank\"&gt;Labour criticises National’s jobs for mates, but won’t commit to stopping it&lt;/a&gt;&amp;nbs",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNzZsalFsUFlZVjRMMzBZTnJzMFVGbmNIQUlfMzFDTW1Nel9SbnpScFVrWnRZelNQeUdzQ1FkeTRPWnJfSnlGTDJ5VHRvVVBrajFBeTJ2ZXFGMjZKWDdtRHZ2cmk3V3FZZmNWNTg0TEw4UTRuN2d2Y2QtMTBKV0pHcXQxYUZNWGQ3cHFnNUxCay1kaWd3Umk0ajkzQlNaeDVaM1pQU0FTMWE?oc=5",
-      "source": "Stuff",
-      "publishedAt": "Wed, 21 Oct 2026 18:12:20 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "via": "rss",
-      "politicalLikely": true
-    },
-    {
-      "title": "From low blows to outrageous quips – party leaders (and host) get lippy in Powerbrokers’ Debate - NZ Herald",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWlJfVk51bVlQeVpvbDZ5cXZQRVp6eWtjZkZuOUEtSHg3SlpKYnZ1LTN6WUVGUy1MbndhS2pBUUNrNTRBQkxnQlhGc0ZoM0F0SVVvTHg4WDBkOEhsZThtck05YmxDeXFFQ3dBN2lBSkwxRGFuTWM5QUVoRU1EazUyLXlHSnV2dDFsUlZaWVZrbEVlQ3Z1YXN0bGpmUjExU1pLTllPQjBEcnM0Q1JINXRfR2pFS2JlWEJ5RF9xVFhZQXJOZWRHOWNvNlZzQmtRM01INVFwZjRDZGtLZjRjV00tMXYxNlUzY1E?oc=5\" target=\"_blank\"&gt;From low b",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWlJfVk51bVlQeVpvbDZ5cXZQRVp6eWtjZkZuOUEtSHg3SlpKYnZ1LTN6WUVGUy1MbndhS2pBUUNrNTRBQkxnQlhGc0ZoM0F0SVVvTHg4WDBkOEhsZThtck05YmxDeXFFQ3dBN2lBSkwxRGFuTWM5QUVoRU1EazUyLXlHSnV2dDFsUlZaWVZrbEVlQ3Z1YXN0bGpmUjExU1pLTllPQjBEcnM0Q1JINXRfR2pFS2JlWEJ5RF9xVFhZQXJOZWRHOWNvNlZzQmtRM01INVFwZjRDZGtLZjRjV00tMXYxNlUzY1E?oc=5",
-      "source": "NZ Herald",
-      "publishedAt": "Wed, 21 Oct 2026 18:04:23 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "via": "rss",
-      "politicalLikely": true
-    },
-    {
-      "title": "'Serious questions to answer': Labour slams Luxon over Israel's Pacific Islands Forum move",
-      "description": "",
-      "url": "https://www.rnz.co.nz/news/pacific/2054343/serious-questions-to-answer-labour-slams-luxon-over-israel-s-pacific-islands-forum-move",
-      "source": "RNZ",
-      "publishedAt": "Wed, 21 Oct 2026 16:38:36 +1300",
-      "image": "https://media.rnztools.nz/rnz/image/upload/s--St1Oz1DQ--/t_tohu-badge-facebook/f_auto/q_auto/4JGF6A2_English_NEWSROOM_2026_MFA_Saar_Fiji_jpg",
-      "via": "rss",
-      "politicalLikely": true
-    },
-    {
-      "title": "Latest from Christopher Luxon - NZ Herald",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE45U3BVdGR1bGMta0NFbHhIcGwxR1A2YzRXcGMyc2c1Qy1aQWMzU0JpemJxMnpPQTNCcllFdHA0VGJMSlJlck43Y0NyeV9KTk0wQ0tuakxwUjN2T0FiQjRKNl9Mb1E?oc=5\" target=\"_blank\"&gt;Latest from Christopher Luxon&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;NZ Herald&lt;/font&gt;",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45U3BVdGR1bGMta0NFbHhIcGwxR1A2YzRXcGMyc2c1Qy1aQWMzU0JpemJxMnpPQTNCcllFdHA0VGJMSlJlck43Y0NyeV9KTk0wQ0tuakxwUjN2T0FiQjRKNl9Mb1E?oc=5",
-      "source": "NZ Herald",
-      "publishedAt": "Wed, 21 Oct 2026 16:35:21 GMT",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
