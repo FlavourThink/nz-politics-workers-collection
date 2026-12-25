@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T01:10:22.879Z",
-  "collectedAt": "2026-12-25T01:10:22.879Z",
-  "durationMs": 20723,
+  "updatedAt": "2026-12-25T10:02:01.562Z",
+  "collectedAt": "2026-12-25T10:02:01.562Z",
+  "durationMs": 20888,
   "source": "nz-politics-workers-collection/news",
   "count": 120,
-  "images": 120,
+  "images": 117,
   "errors": [
     {
       "error": "proxy HTTP 403"
@@ -1093,6 +1093,16 @@
       "politicalLikely": true
     },
     {
+      "title": "No govt by Xmas: Luxon, Seymour say 'important', 'difficult' issues remain - 1News",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPd3h5M05oRVZJLTlnX1FocUJQMnkyZU9EekhpM1ZXLXlFbFZPdzJRU2ttOEFmMmx4WFBCRjR5Z2RyQndrV1RNdTNGOWVSdlprNi1nZnNOcmY0aEh1M1NsMjBodjhTSENLRXNBSXVYUDUzMlJCSUNfQ25iUzFJZHJobk9JQlR0QW43TjBwSmdMeEIxMkJrY2R4X1FvY2VxeS1HUl9ieHV3?oc=5\" target=\"_blank\"&gt;No govt by Xmas: Luxon, Seymour say 'important', 'difficult' issues remain&lt;/a&gt;&amp;nbsp;&am",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd3h5M05oRVZJLTlnX1FocUJQMnkyZU9EekhpM1ZXLXlFbFZPdzJRU2ttOEFmMmx4WFBCRjR5Z2RyQndrV1RNdTNGOWVSdlprNi1nZnNOcmY0aEh1M1NsMjBodjhTSENLRXNBSXVYUDUzMlJCSUNfQ25iUzFJZHJobk9JQlR0QW43TjBwSmdMeEIxMkJrY2R4X1FvY2VxeS1HUl9ieHV3?oc=5",
+      "source": "1News",
+      "publishedAt": "Wed, 23 Dec 2026 23:20:06 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "via": "rss",
+      "politicalLikely": true
+    },
+    {
       "title": "Christopher Luxon on why coalition deal couldn’t be done by Christmas - Stuff",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWS1KNjFyN1E5QlFXTHZ3aEdGdGNmWFpMbXFTdFQyZ21EZ1ZZcWRsYnpyeHp5eW9TT055S1FzcFhReHY1ZzNMYW53NkRxUE9fUEkxLUNEamR3dEJONlE5SDUteHFqUUR0RkJheUp0QVNHWUZUNlFDWjY3NU5nYTQyTS1DYlk4ckpnMW9iZWNyN1luUFhuc3RQYldfeDg3d1JnSDNSNDIxZnk?oc=5\" target=\"_blank\"&gt;Christopher Luxon on why coalition deal couldn’t be done by Christmas&lt;/a&gt;&amp;nbsp;&amp;",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWS1KNjFyN1E5QlFXTHZ3aEdGdGNmWFpMbXFTdFQyZ21EZ1ZZcWRsYnpyeHp5eW9TT055S1FzcFhReHY1ZzNMYW53NkRxUE9fUEkxLUNEamR3dEJONlE5SDUteHFqUUR0RkJheUp0QVNHWUZUNlFDWjY3NU5nYTQyTS1DYlk4ckpnMW9iZWNyN1luUFhuc3RQYldfeDg3d1JnSDNSNDIxZnk?oc=5",
@@ -1103,12 +1113,22 @@
       "politicalLikely": true
     },
     {
+      "title": "'Extremely dangerous': Authorities condemn beached whale fire in Porirua - 1News",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTZFY1QzRS1DNE5vQ1M5WTVYazg4N3BkM2VoU2pteWNjRGlXZlpHZHdKaVIwZFI0UmZjR3NhMGMzbkd1UG81REUxZDZJNGI1Y3I1WW1fdWZza1BMV05vblBBdnJnSF9JZEdiTU5ENU9vMmdLVy12enhlNVAtaE53SEJwVzZmMzdHdFNUWi1FdWhSc2F2aWdxbFZITXdSaGtsNXh5ZmRQd3U?oc=5\" target=\"_blank\"&gt;'Extremely dangerous': Authorities condemn beached whale fire in Porirua&lt;/a&gt;&amp;nbsp;&a",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTZFY1QzRS1DNE5vQ1M5WTVYazg4N3BkM2VoU2pteWNjRGlXZlpHZHdKaVIwZFI0UmZjR3NhMGMzbkd1UG81REUxZDZJNGI1Y3I1WW1fdWZza1BMV05vblBBdnJnSF9JZEdiTU5ENU9vMmdLVy12enhlNVAtaE53SEJwVzZmMzdHdFNUWi1FdWhSc2F2aWdxbFZITXdSaGtsNXh5ZmRQd3U?oc=5",
+      "source": "1News",
+      "publishedAt": "Wed, 23 Dec 2026 23:08:16 GMT",
+      "image": null,
+      "via": "rss",
+      "politicalLikely": true
+    },
+    {
       "title": "‘We don’t have a deal yet’: Christopher Luxon says almost 600 policies worked through but no final agreements - The Post NZ",
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWZVVUk4NjAtQXFIb2hjaU1RcGd3N2RGR1VYZXF6WFdnQlE5Nlk4NVpTcUFYYy15SjdqRjJVVTJrNDJwck5KVjl6Y18tOEFhYlA1WWlDQ2V0aFdtRnV6bGJERlN6RHM1RHRZRl91SjdmTGFHbEZzSW1RSzU4ZDFacWx1czRoWDFHaU1rTXUtMWl4bDlEMnVtQzJIQXlzQ3Z3RUFtR0VDR2lETjBmU0FpSEhQRkJjSDNmS09yaFdWM2xKR3B0MGhOdUpPMzJUenlqcm4wWTRxWU5MMkRT?oc=5\" target=\"_blank\"&gt;‘We don’t have a deal yet",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWZVVUk4NjAtQXFIb2hjaU1RcGd3N2RGR1VYZXF6WFdnQlE5Nlk4NVpTcUFYYy15SjdqRjJVVTJrNDJwck5KVjl6Y18tOEFhYlA1WWlDQ2V0aFdtRnV6bGJERlN6RHM1RHRZRl91SjdmTGFHbEZzSW1RSzU4ZDFacWx1czRoWDFHaU1rTXUtMWl4bDlEMnVtQzJIQXlzQ3Z3RUFtR0VDR2lETjBmU0FpSEhQRkJjSDNmS09yaFdWM2xKR3B0MGhOdUpPMzJUenlqcm4wWTRxWU5MMkRT?oc=5",
       "source": "The Post",
       "publishedAt": "Wed, 23 Dec 2026 23:02:40 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "image": null,
       "via": "rss",
       "politicalLikely": true
     },
@@ -1138,7 +1158,7 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYmh4a0pZSHpOd0pmZnBTYWNVaVB0WFVLa3NVMzRFRlR3dmQyZVNLNlg0eHFHUFNOd0NuX3ItQzdoaUFVWE5EU284aUFUQkhmdml2RHRqekV5OTBNc1ZiRG5mRk05UWFYanF4VkNndGVMTkZDMzBSR0dCUTdXTEsxY2c3ckxYeHYxS094UEdqZFZpODdWSGVvLWk4T1R5ZUNiSTVxYUQ0bmFlak9xNFdlY1VOTEdvZ2RNYjdRWk1hNXFPOTEtZGIzbExYNE00Z1JrOXpUcjA4ZHo1ZnZjSjE1aHBLOTI0TUxmbWFWaVZB?oc=5",
       "source": "NZ Herald",
       "publishedAt": "Wed, 23 Dec 2026 21:08:22 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "image": null,
       "via": "rss",
       "politicalLikely": true
     },
@@ -1188,26 +1208,6 @@
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNd1NTeUhHNTFDV0NLNUVnMWtza0p1SjNSS21NZnVLY1dMdm5pSVBreEgzdGJmdlJ4bGVUUVJYenV2WjJlNEVhd3dBMjVKd29NQnF6dk5temhKY1J5QlhrQmFmSVVZbElWQTh1WThsSjg3bUI3NF9zYzFLcXo1cFR4TGU5NV9rME5UVV8yazloQjhJdTFDVng1S09MT21MNFBRU0RueU5iZEhKMjlYM2daZkVQZWhSWWdoQ28tMDQ4d2FndjZNRTgyRGZBWFJyem9sSHMyUUxnMkNIZVF4dWt6TjBvamwwSWJ1Smp6b050T25qWHF5SHc?oc=5",
       "source": "NZ Herald",
       "publishedAt": "Wed, 23 Dec 2026 07:38:53 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "via": "rss",
-      "politicalLikely": true
-    },
-    {
-      "title": "Reprieve, not absolution, for Auckland mayor Wayne Brown as investigation begins - The Post NZ",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxORlA2UDNVdEFycV91dkZqZHVCMTlXTTN4VUsyNmkzejRPeWhvNGV5UmR2SnVYOGhaTGJUUW9YdHFNR3MxWVRYNUxic05fTVR4Snhwc1FIUGhYWWxiWERQTXYtLXQwUnhvT1pKRXU3S1E5LXBuLWpQRE95NmhLNlV1M3lmX01xTEU5cEEzMlI2LXdMRVJCR1lRdThmNlNfN01pcXg1R3VKYzN1SWtNX1pILXdmdkxwQQ?oc=5\" target=\"_blank\"&gt;Reprieve, not absolution, for Auckland mayor Wayne Brown as investigation b",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORlA2UDNVdEFycV91dkZqZHVCMTlXTTN4VUsyNmkzejRPeWhvNGV5UmR2SnVYOGhaTGJUUW9YdHFNR3MxWVRYNUxic05fTVR4Snhwc1FIUGhYWWxiWERQTXYtLXQwUnhvT1pKRXU3S1E5LXBuLWpQRE95NmhLNlV1M3lmX01xTEU5cEEzMlI2LXdMRVJCR1lRdThmNlNfN01pcXg1R3VKYzN1SWtNX1pILXdmdkxwQQ?oc=5",
-      "source": "The Post",
-      "publishedAt": "Wed, 23 Dec 2026 04:28:01 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "via": "rss",
-      "politicalLikely": true
-    },
-    {
-      "title": "Luxon in Queenstown again: Same energy, very different circumstances - NZ Herald",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxNbF9NbFRSbDJlRHpOTVpHb0lPRXQxSHc1VGdydWplUFRGc1htSzRmZ3Mzc21oS05RMU82dGVyVExPTnRObVFXUXVhZEhmQ1E3dFlyQmU1bXUtR2tWQXN4TU0tNzJEc3JHeUt6a0pXWGlXY1ZSV0JSQ2YyazNwRWxXYUVNbzVaaExWYlM1OG5LY0s0NU1xQlhmQmd2dnpVcHZuNDlETGNJR09VaDFHdzJ5MG82VzJEc1V1a1YtNENrd3ZzdUQ4UVpLNjRXbjMyY0ZRa2xqanRqWjJXY1RWejNCWDBWWV8xOXNfT0JHaV9VeElBUldIT1BTTF8zWHRIT0VMbFB",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNbF9NbFRSbDJlRHpOTVpHb0lPRXQxSHc1VGdydWplUFRGc1htSzRmZ3Mzc21oS05RMU82dGVyVExPTnRObVFXUXVhZEhmQ1E3dFlyQmU1bXUtR2tWQXN4TU0tNzJEc3JHeUt6a0pXWGlXY1ZSV0JSQ2YyazNwRWxXYUVNbzVaaExWYlM1OG5LY0s0NU1xQlhmQmd2dnpVcHZuNDlETGNJR09VaDFHdzJ5MG82VzJEc1V1a1YtNENrd3ZzdUQ4UVpLNjRXbjMyY0ZRa2xqanRqWjJXY1RWejNCWDBWWV8xOXNfT0JHaV9VeElBUldIT1BTTF8zWHRIT0VMbFBR?oc=5",
-      "source": "NZ Herald",
-      "publishedAt": "Wed, 23 Dec 2026 00:57:47 GMT",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
