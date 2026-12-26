@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T18:31:53.622Z",
-  "collectedAt": "2026-12-25T18:31:53.622Z",
-  "durationMs": 21120,
+  "updatedAt": "2026-12-26T00:59:32.772Z",
+  "collectedAt": "2026-12-26T00:59:32.772Z",
+  "durationMs": 20585,
   "source": "nz-politics-workers-collection/news",
   "count": 120,
-  "images": 117,
+  "images": 120,
   "errors": [
     {
       "error": "proxy HTTP 403"
@@ -1148,7 +1148,7 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVnk0Y21ISTJGMmIzTGhyYTZhWkhVb3pLRjB5bkNDTUhnYXhubmhaLVBpanZoMmd4ZjdTMU42WTFpUmNoaFM0Sm90UGVyb2RCNnZweXBRM0Q0R3dPYWxoeDVMb3BrRHNTNzBqUmpzV3J1YWUtU0U4a2I4MTdCMHlsNDI5bUhJQ1FIT2pYLU52ZVZYUDFSNGpRcE9KVVVGOFZIclJNUzN6WjJiZFczUU1ac3U3OUZOeFMwenc?oc=5",
       "source": "The Post",
       "publishedAt": "Wed, 23 Dec 2026 21:14:10 GMT",
-      "image": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
     },
@@ -1158,7 +1158,7 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYmh4a0pZSHpOd0pmZnBTYWNVaVB0WFVLa3NVMzRFRlR3dmQyZVNLNlg0eHFHUFNOd0NuX3ItQzdoaUFVWE5EU284aUFUQkhmdml2RHRqekV5OTBNc1ZiRG5mRk05UWFYanF4VkNndGVMTkZDMzBSR0dCUTdXTEsxY2c3ckxYeHYxS094UEdqZFZpODdWSGVvLWk4T1R5ZUNiSTVxYUQ0bmFlak9xNFdlY1VOTEdvZ2RNYjdRWk1hNXFPOTEtZGIzbExYNE00Z1JrOXpUcjA4ZHo1ZnZjSjE1aHBLOTI0TUxmbWFWaVZB?oc=5",
       "source": "NZ Herald",
       "publishedAt": "Wed, 23 Dec 2026 21:08:22 GMT",
-      "image": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
     },
@@ -1168,7 +1168,7 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeWliQTlOdGlwblFySFBKUF8yVXg0M1FxODRGaWNuWDV1cndndXg0MnVIQmp0V2JjcFhKRWJLVHR3aXJZeXJETWg1aVZDbTY0aGt2dHVqa04xamFXM2xnaXpQRGd1TXBONTVwOVlzV0NwVENLbDMtc004b21HWlc3cmN0TEF1SjR5WGgtaVpNbWxJbWd5MWZtRmJnSkNua1J1cGd6VndjQzdIOGZDMnNnU09YZDY3dw?oc=5",
       "source": "Stuff",
       "publishedAt": "Wed, 23 Dec 2026 20:19:10 GMT",
-      "image": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
     },
