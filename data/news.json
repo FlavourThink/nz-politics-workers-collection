@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26T17:31:09.955Z",
-  "collectedAt": "2026-12-26T17:31:09.955Z",
-  "durationMs": 21109,
+  "updatedAt": "2026-12-26T21:33:48.359Z",
+  "collectedAt": "2026-12-26T21:33:48.359Z",
+  "durationMs": 19966,
   "source": "nz-politics-workers-collection/news",
   "count": 120,
-  "images": 114,
+  "images": 120,
   "errors": [],
   "feedsTried": 12,
   "articles": [
@@ -1094,7 +1094,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd3h5M05oRVZJLTlnX1FocUJQMnkyZU9EekhpM1ZXLXlFbFZPdzJRU2ttOEFmMmx4WFBCRjR5Z2RyQndrV1RNdTNGOWVSdlprNi1nZnNOcmY0aEh1M1NsMjBodjhTSENLRXNBSXVYUDUzMlJCSUNfQ25iUzFJZHJobk9JQlR0QW43TjBwSmdMeEIxMkJrY2R4X1FvY2VxeS1HUl9ieHV3?oc=5",
       "source": "1News",
       "publishedAt": "Wed, 23 Dec 2026 23:20:06 GMT",
-      "image": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
     },
@@ -1104,7 +1104,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWS1KNjFyN1E5QlFXTHZ3aEdGdGNmWFpMbXFTdFQyZ21EZ1ZZcWRsYnpyeHp5eW9TT055S1FzcFhReHY1ZzNMYW53NkRxUE9fUEkxLUNEamR3dEJONlE5SDUteHFqUUR0RkJheUp0QVNHWUZUNlFDWjY3NU5nYTQyTS1DYlk4ckpnMW9iZWNyN1luUFhuc3RQYldfeDg3d1JnSDNSNDIxZnk?oc=5",
       "source": "Stuff",
       "publishedAt": "Wed, 23 Dec 2026 23:13:04 GMT",
-      "image": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
     },
@@ -1124,7 +1124,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWZVVUk4NjAtQXFIb2hjaU1RcGd3N2RGR1VYZXF6WFdnQlE5Nlk4NVpTcUFYYy15SjdqRjJVVTJrNDJwck5KVjl6Y18tOEFhYlA1WWlDQ2V0aFdtRnV6bGJERlN6RHM1RHRZRl91SjdmTGFHbEZzSW1RSzU4ZDFacWx1czRoWDFHaU1rTXUtMWl4bDlEMnVtQzJIQXlzQ3Z3RUFtR0VDR2lETjBmU0FpSEhQRkJjSDNmS09yaFdWM2xKR3B0MGhOdUpPMzJUenlqcm4wWTRxWU5MMkRT?oc=5",
       "source": "The Post",
       "publishedAt": "Wed, 23 Dec 2026 23:02:40 GMT",
-      "image": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
     },
@@ -1174,7 +1174,7 @@
       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPeTRRRnkxNzVNektsQ0hreVA3ZERhZ2hEMU5md09lTWp4dkhKbE0xZzNaSmZjendMRFM5SjJxZVNaMDFoSHZVb3kyZVBNY1dZVXlEa3p4bmhOYzJ5QldhdjZEMmxiSHJnVTA2emxmOEtJLXV5bTlrbzNNcEJKeWRZLThFa0dfWVBNTDhkVzM5bWdBNzBaWGZPcmttcnpZQXZ1LU1FTmp2S05wLW1WWUNxaEFuZC1BazV1SFlXZ0U4eGs3V2xmZFp6c2xpcnZGdTZfTFM0T1pfb1RQa2Y0X1JVZ1l2aG5ERGJrb3BobU9wZjJuWjZhZjVaSU5zM3IycmtZSU54ZXdoVGlobFg3MENXN1BnQVpPWDJXNVg4?oc=5",
       "source": "NZ Herald",
       "publishedAt": "Wed, 23 Dec 2026 20:11:00 GMT",
-      "image": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
     },
@@ -1184,7 +1184,7 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNGc0b2ZSdGUzNDIxWW1aVG5sdk1SbEZGVDY0YWI1TFA4cFRiU1BQbmdNWFlTVzdyTGtsNWRNWk5YeUNYSzVxWmRLMDVrbC1Uby0wNUM3WDRCanJkdXZrNTNMMlB0M3lWQmFGbHhSQllMYkdFSGxoSmN1eVRRUUFIazZENnV4YmtYWXpmTk1zTEJBUW1Mb3pnNGtPVGNRanNIQm9UVDFpWm1EbVN2ODBzamJOV0F5cVZSMEFxSjlzT2doOTRJb19NeEE4ZzdxMDM4U3VTd2xza3NQRWZLMVZSaA?oc=5",
       "source": "NZ Herald",
       "publishedAt": "Wed, 23 Dec 2026 18:51:06 GMT",
-      "image": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
     },
@@ -1204,7 +1204,7 @@
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNd1NTeUhHNTFDV0NLNUVnMWtza0p1SjNSS21NZnVLY1dMdm5pSVBreEgzdGJmdlJ4bGVUUVJYenV2WjJlNEVhd3dBMjVKd29NQnF6dk5temhKY1J5QlhrQmFmSVVZbElWQTh1WThsSjg3bUI3NF9zYzFLcXo1cFR4TGU5NV9rME5UVV8yazloQjhJdTFDVng1S09MT21MNFBRU0RueU5iZEhKMjlYM2daZkVQZWhSWWdoQ28tMDQ4d2FndjZNRTgyRGZBWFJyem9sSHMyUUxnMkNIZVF4dWt6TjBvamwwSWJ1Smp6b050T25qWHF5SHc?oc=5",
       "source": "NZ Herald",
       "publishedAt": "Wed, 23 Dec 2026 07:38:53 GMT",
-      "image": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
     }
