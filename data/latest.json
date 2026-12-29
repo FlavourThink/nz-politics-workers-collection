@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T14:08:07.942Z",
+  "updatedAt": "2026-12-29T17:01:10.813Z",
   "news": {
-    "updatedAt": "2026-12-29T06:35:02.663Z",
+    "updatedAt": "2026-12-29T17:00:49.600Z",
     "count": 120,
     "articles": [
       {
@@ -235,6 +235,16 @@
         "politicalLikely": true
       },
       {
+        "title": "Iwi trying to stop spread of gold clams shaken by racist abuse",
+        "description": "",
+        "url": "https://www.rnz.co.nz/news/environment/3382809/iwi-trying-to-stop-spread-of-gold-clams-shaken-by-racist-abuse",
+        "source": "RNZ",
+        "publishedAt": "Wed, 30 Dec 2026 04:59:54 +1300",
+        "image": null,
+        "via": "rss",
+        "politicalLikely": true
+      },
+      {
         "title": "Smokefree legislation scrapping narrative 'has got away on itself' - Associate Health Minister Casey Costello - Stuff",
         "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQazJUT2EtWDFQaXo5NVU0YTgwZWs3NGtYejF4SS1XZC1HeGtkY3hROS02SG9yYngtRE1yTmI5TVExS0pNMmRHT3ZHcFlFc1dWWmFKSGczcU03dk9PLWRNUjhRTklTczFOaThnRzdtVk12ZWJsb1F2WHBKVlUzS1A1cEJpWTFNekJyOXZuMFQ4TVJoQmhHODlmeXA5ODVERnB2XzEwUXZIQXV6TGI5dXBlQ1c1cHRGT2hWdWhZVnlQZ1g0d1lVcll3aEt5VVQxTmlGVjJpM0dYMDJPS1U4?oc=5\" target=\"_blank\"&gt;Smokefree legislation scr",
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQazJUT2EtWDFQaXo5NVU0YTgwZWs3NGtYejF4SS1XZC1HeGtkY3hROS02SG9yYngtRE1yTmI5TVExS0pNMmRHT3ZHcFlFc1dWWmFKSGczcU03dk9PLWRNUjhRTklTczFOaThnRzdtVk12ZWJsb1F2WHBKVlUzS1A1cEJpWTFNekJyOXZuMFQ4TVJoQmhHODlmeXA5ODVERnB2XzEwUXZIQXV6TGI5dXBlQ1c1cHRGT2hWdWhZVnlQZ1g0d1lVcll3aEt5VVQxTmlGVjJpM0dYMDJPS1U4?oc=5",
@@ -391,16 +401,6 @@
         "source": "The Post",
         "publishedAt": "Wed, 28 Oct 2026 15:00:00 GMT",
         "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-        "via": "rss",
-        "politicalLikely": true
-      },
-      {
-        "title": "‘Sense of responsibility’: Qiulae Wong on quest to become the first Asian leader of a political party in Parliament",
-        "description": "",
-        "url": "https://www.rnz.co.nz/news/chinese-english/2188337/sense-of-responsibility-qiulae-wong-on-quest-to-become-the-first-asian-leader-of-a-political-party-in-parliament",
-        "source": "RNZ",
-        "publishedAt": "Wed, 28 Oct 2026 14:31:31 +1300",
-        "image": "https://media.rnztools.nz/rnz/image/upload/s--8rqSemhv--/t_tohu-badge-facebook/f_auto/q_auto/4JH1440_0S7A7731_jpg_1",
         "via": "rss",
         "politicalLikely": true
       }
