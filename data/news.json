@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30T13:54:53.613Z",
-  "collectedAt": "2026-12-30T13:54:53.613Z",
-  "durationMs": 53331,
+  "updatedAt": "2026-12-30T21:08:03.422Z",
+  "collectedAt": "2026-12-30T21:08:03.422Z",
+  "durationMs": 20649,
   "source": "nz-politics-workers-collection/news",
   "count": 120,
-  "images": 118,
+  "images": 119,
   "errors": [
     {
       "error": "proxy HTTP 403"
@@ -238,6 +238,46 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT1lkWFlqTEpCdmZ2RUtFclpBdEttb1dERl9GSHlWd3c0dHFqczgyUVNqd1NRRUtvV0R0QVZpLTVmVld0U1d1Z1dTdjZwaWtfUWVBWFA0ZDFlQXhhUi1VeEVIU3NTOTJtVUtfM3JMN2k0VTYxM1BIOFR5ZHkyNVJfOFhfR2dEQ3hCUWxoOEh4QQ?oc=5",
       "source": "Stuff",
       "publishedAt": "Wed, 30 Sep 2026 00:51:45 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "via": "rss",
+      "politicalLikely": true
+    },
+    {
+      "title": "'Cuba is the victim': Ambassador to NZ responds to Peters on US strike - 1News",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQLURRQTl5bFRjTVFWa0VyekQ1N0lrLXVOblhTeEhQZGd0SXhvLUphek8xVExhOVlmTWJMLVc5ZXpWRXZjM1U1dFZjUDBOTUdoeTRLOTFJRlU4aGFCRjlBdzhwSGt0STBDXzEtMEU3WWtRamlRS3FncmkwRC1VMGphWTQ5N2VtVF9qTF9LcWtaT3dMVG5JbXRwLXV1dU1RZUFLUzBGNnFR?oc=5\" target=\"_blank\"&gt;'Cuba is the victim': Ambassador to NZ responds to Peters on US strike&lt;/a&gt;&amp;nbsp;&amp;nb",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLURRQTl5bFRjTVFWa0VyekQ1N0lrLXVOblhTeEhQZGd0SXhvLUphek8xVExhOVlmTWJMLVc5ZXpWRXZjM1U1dFZjUDBOTUdoeTRLOTFJRlU4aGFCRjlBdzhwSGt0STBDXzEtMEU3WWtRamlRS3FncmkwRC1VMGphWTQ5N2VtVF9qTF9LcWtaT3dMVG5JbXRwLXV1dU1RZUFLUzBGNnFR?oc=5",
+      "source": "1News",
+      "publishedAt": "Wed, 30 Dec 2026 19:56:03 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "via": "rss",
+      "politicalLikely": true
+    },
+    {
+      "title": "Kim Jong Un condemns Trump’s ‘tyrannical’ attack on Cuba, calls US a ‘rogue state’ - Stuff",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGtXOHROaXpUdnkzWHVFbmVDbHpPN1YyOXRCT3Fhd3dOSHJHVDY0OHc5MWhDRkNRNUZoOW45NkpXYkxmLWFxVTg5X0tIMWhwTllXS3l2Q0w5VWFyNjF0NF9lQzJrMHpVYy0tazY4UGZRSzNoUEJlQ19nSkhXdEFTdVdta0t4eG1yNlFWZGN5V1NSQXJqdjlpcjNmY2JyMFktZEo4R0hVRVM?oc=5\" target=\"_blank\"&gt;Kim Jong Un condemns Trump’s ‘tyrannical’ attack on Cuba, calls US a ‘rogue state’&lt;/a&gt;&a",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGtXOHROaXpUdnkzWHVFbmVDbHpPN1YyOXRCT3Fhd3dOSHJHVDY0OHc5MWhDRkNRNUZoOW45NkpXYkxmLWFxVTg5X0tIMWhwTllXS3l2Q0w5VWFyNjF0NF9lQzJrMHpVYy0tazY4UGZRSzNoUEJlQ19nSkhXdEFTdVdta0t4eG1yNlFWZGN5V1NSQXJqdjlpcjNmY2JyMFktZEo4R0hVRVM?oc=5",
+      "source": "Stuff",
+      "publishedAt": "Wed, 30 Dec 2026 17:22:41 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "via": "rss",
+      "politicalLikely": true
+    },
+    {
+      "title": "Being an MP is not a profession, so why do we organise Parliament like it is? - NZ Herald",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRS1sTTM0ZFRxUTQtR3JRLVNudUFNSURRVjFQX000dGJhc3dPdGJHWUVMUUs0NHNUaW1zejg0NVRLODlnMmFjVVdDMGNycHlLUEk5RmlZb1lQWDRsRU5SdWRIT1dSWXpyM0lkNzJoSHZUdDJGcFgxNVpEUmN3V3ZUcnBnMTlKMnRQZ3Jtd0hZR2pEU09wakRKOHUtUWZNeWVjQnlpUWxNY055YzNtdmhPTGZWVWFGbVNsRFl3?oc=5\" target=\"_blank\"&gt;Being an MP is not a profession, so why do we organise Parliament lik",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRS1sTTM0ZFRxUTQtR3JRLVNudUFNSURRVjFQX000dGJhc3dPdGJHWUVMUUs0NHNUaW1zejg0NVRLODlnMmFjVVdDMGNycHlLUEk5RmlZb1lQWDRsRU5SdWRIT1dSWXpyM0lkNzJoSHZUdDJGcFgxNVpEUmN3V3ZUcnBnMTlKMnRQZ3Jtd0hZR2pEU09wakRKOHUtUWZNeWVjQnlpUWxNY055YzNtdmhPTGZWVWFGbVNsRFl3?oc=5",
+      "source": "NZ Herald",
+      "publishedAt": "Wed, 30 Dec 2026 16:12:39 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "via": "rss",
+      "politicalLikely": true
+    },
+    {
+      "title": "2026 ends with no government formed but Luxon back in talks - Stuff",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBZVE9rYkE4SGwybjBqd0VNZmZaTWJ0bXpXUVM1SWcxUFl2ZHBoYUt1YnYwLUpGZkNzQWhzZGVlYmVtMkpINGUyd0NJMFNlZEd6RG9FMmsyaFA3T3hNMWIzNEtnYWs3Ul8wYk9MY3FnOWFETjFvMUc0MVl6NWlUZw?oc=5\" target=\"_blank\"&gt;2026 ends with no government formed but Luxon back in talks&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Stuff&lt;/font&gt;",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZVE9rYkE4SGwybjBqd0VNZmZaTWJ0bXpXUVM1SWcxUFl2ZHBoYUt1YnYwLUpGZkNzQWhzZGVlYmVtMkpINGUyd0NJMFNlZEd6RG9FMmsyaFA3T3hNMWIzNEtnYWs3Ul8wYk9MY3FnOWFETjFvMUc0MVl6NWlUZw?oc=5",
+      "source": "Stuff",
+      "publishedAt": "Wed, 30 Dec 2026 15:00:00 GMT",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
@@ -1128,7 +1168,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd3h5M05oRVZJLTlnX1FocUJQMnkyZU9EekhpM1ZXLXlFbFZPdzJRU2ttOEFmMmx4WFBCRjR5Z2RyQndrV1RNdTNGOWVSdlprNi1nZnNOcmY0aEh1M1NsMjBodjhTSENLRXNBSXVYUDUzMlJCSUNfQ25iUzFJZHJobk9JQlR0QW43TjBwSmdMeEIxMkJrY2R4X1FvY2VxeS1HUl9ieHV3?oc=5",
       "source": "1News",
       "publishedAt": "Wed, 23 Dec 2026 23:20:06 GMT",
-      "image": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
     },
@@ -1168,46 +1208,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWZVVUk4NjAtQXFIb2hjaU1RcGd3N2RGR1VYZXF6WFdnQlE5Nlk4NVpTcUFYYy15SjdqRjJVVTJrNDJwck5KVjl6Y18tOEFhYlA1WWlDQ2V0aFdtRnV6bGJERlN6RHM1RHRZRl91SjdmTGFHbEZzSW1RSzU4ZDFacWx1czRoWDFHaU1rTXUtMWl4bDlEMnVtQzJIQXlzQ3Z3RUFtR0VDR2lETjBmU0FpSEhQRkJjSDNmS09yaFdWM2xKR3B0MGhOdUpPMzJUenlqcm4wWTRxWU5MMkRT?oc=5",
       "source": "The Post",
       "publishedAt": "Wed, 23 Dec 2026 23:02:40 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "via": "rss",
-      "politicalLikely": true
-    },
-    {
-      "title": "Dame Jacinda Ardern offers Robert Irwin a sweet deal in age-old pavlova debate - 1News",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQODhmRUwtbGtZa3UxZUJSREFoMmozdWVVLVV2bElaT2tvT19rNDNnQ3IyQWctejVJb0RSRlNUSFVRWXdBNlp6ZzZJbGpUTnBCVElzaGswZThNX2tycFhWRVIzeW5vUzZwY3E0SE5LbHQ3bExrR0hEa1ZIQVVoZ1VDdGlwUmQ5ZTdTMnNZZkoyU0xXbTJSc0U4dzlqeHFMODF1MFVUUkxZRVpvWV9tbGV6VnNsaDk?oc=5\" target=\"_blank\"&gt;Dame Jacinda Ardern offers Robert Irwin a sweet deal in age-old pavlova debate",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQODhmRUwtbGtZa3UxZUJSREFoMmozdWVVLVV2bElaT2tvT19rNDNnQ3IyQWctejVJb0RSRlNUSFVRWXdBNlp6ZzZJbGpUTnBCVElzaGswZThNX2tycFhWRVIzeW5vUzZwY3E0SE5LbHQ3bExrR0hEa1ZIQVVoZ1VDdGlwUmQ5ZTdTMnNZZkoyU0xXbTJSc0U4dzlqeHFMODF1MFVUUkxZRVpvWV9tbGV6VnNsaDk?oc=5",
-      "source": "1News",
-      "publishedAt": "Wed, 23 Dec 2026 22:45:04 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "via": "rss",
-      "politicalLikely": true
-    },
-    {
-      "title": "Caretaker Trade Minister Todd McClay to fly to US to oppose threat of tariffs on NZ lamb exports - The Post NZ",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPREdiNjl2NDdfLTB6ZGV3VlFkbjktbXRnY0hqY3Q3bFB1dUJxOHoyLUMtRFlBSWZtSTZNczVZNk5QVUIzTWVQSDhnSkVKMmZOWmxsQ3BXOVRvQkhza19Od0p2OUR5aXpHb3ZyVnoyVGNVR05jNzM3Z3JSSjFfQ1lHRHozNmlLNzhqdkNILUJocnZOMWM5emtweGJrR29XeHhkN2YzaFI0d2Jxb1hWUHQ3Y0VlRFpRbDgxVmxCWTk5b25BeGQ5andBag?oc=5\" target=\"_blank\"&gt;Caretaker Trade Minister Todd McClay to fly to US t",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPREdiNjl2NDdfLTB6ZGV3VlFkbjktbXRnY0hqY3Q3bFB1dUJxOHoyLUMtRFlBSWZtSTZNczVZNk5QVUIzTWVQSDhnSkVKMmZOWmxsQ3BXOVRvQkhza19Od0p2OUR5aXpHb3ZyVnoyVGNVR05jNzM3Z3JSSjFfQ1lHRHozNmlLNzhqdkNILUJocnZOMWM5emtweGJrR29XeHhkN2YzaFI0d2Jxb1hWUHQ3Y0VlRFpRbDgxVmxCWTk5b25BeGQ5andBag?oc=5",
-      "source": "The Post",
-      "publishedAt": "Wed, 23 Dec 2026 22:00:17 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "via": "rss",
-      "politicalLikely": true
-    },
-    {
-      "title": "David Seymour says negotiations are taking ‘longer than any of us would have liked’ - The Post NZ",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQVnk0Y21ISTJGMmIzTGhyYTZhWkhVb3pLRjB5bkNDTUhnYXhubmhaLVBpanZoMmd4ZjdTMU42WTFpUmNoaFM0Sm90UGVyb2RCNnZweXBRM0Q0R3dPYWxoeDVMb3BrRHNTNzBqUmpzV3J1YWUtU0U4a2I4MTdCMHlsNDI5bUhJQ1FIT2pYLU52ZVZYUDFSNGpRcE9KVVVGOFZIclJNUzN6WjJiZFczUU1ac3U3OUZOeFMwenc?oc=5\" target=\"_blank\"&gt;David Seymour says negotiations are taking ‘longer than any of us woul",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVnk0Y21ISTJGMmIzTGhyYTZhWkhVb3pLRjB5bkNDTUhnYXhubmhaLVBpanZoMmd4ZjdTMU42WTFpUmNoaFM0Sm90UGVyb2RCNnZweXBRM0Q0R3dPYWxoeDVMb3BrRHNTNzBqUmpzV3J1YWUtU0U4a2I4MTdCMHlsNDI5bUhJQ1FIT2pYLU52ZVZYUDFSNGpRcE9KVVVGOFZIclJNUzN6WjJiZFczUU1ac3U3OUZOeFMwenc?oc=5",
-      "source": "The Post",
-      "publishedAt": "Wed, 23 Dec 2026 21:14:10 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "via": "rss",
-      "politicalLikely": true
-    },
-    {
-      "title": "Green MP Benjamin Doyle to miss start of week at Parliament following death threats - NZ Herald",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYmh4a0pZSHpOd0pmZnBTYWNVaVB0WFVLa3NVMzRFRlR3dmQyZVNLNlg0eHFHUFNOd0NuX3ItQzdoaUFVWE5EU284aUFUQkhmdml2RHRqekV5OTBNc1ZiRG5mRk05UWFYanF4VkNndGVMTkZDMzBSR0dCUTdXTEsxY2c3ckxYeHYxS094UEdqZFZpODdWSGVvLWk4T1R5ZUNiSTVxYUQ0bmFlak9xNFdlY1VOTEdvZ2RNYjdRWk1hNXFPOTEtZGIzbExYNE00Z1JrOXpUcjA4ZHo1ZnZjSjE1aHBLOTI0TUxmbWFWaVZB?oc=5\" target=\"_blank\"&gt;G",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYmh4a0pZSHpOd0pmZnBTYWNVaVB0WFVLa3NVMzRFRlR3dmQyZVNLNlg0eHFHUFNOd0NuX3ItQzdoaUFVWE5EU284aUFUQkhmdml2RHRqekV5OTBNc1ZiRG5mRk05UWFYanF4VkNndGVMTkZDMzBSR0dCUTdXTEsxY2c3ckxYeHYxS094UEdqZFZpODdWSGVvLWk4T1R5ZUNiSTVxYUQ0bmFlak9xNFdlY1VOTEdvZ2RNYjdRWk1hNXFPOTEtZGIzbExYNE00Z1JrOXpUcjA4ZHo1ZnZjSjE1aHBLOTI0TUxmbWFWaVZB?oc=5",
-      "source": "NZ Herald",
-      "publishedAt": "Wed, 23 Dec 2026 21:08:22 GMT",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
