@@ -1,15 +1,11 @@
 {
-  "updatedAt": "2026-12-31T14:07:42.160Z",
-  "collectedAt": "2026-12-31T14:07:42.160Z",
-  "durationMs": 20858,
+  "updatedAt": "2026-12-31T21:15:40.038Z",
+  "collectedAt": "2026-12-31T21:15:40.038Z",
+  "durationMs": 20654,
   "source": "nz-politics-workers-collection/news",
   "count": 120,
-  "images": 118,
-  "errors": [
-    {
-      "error": "proxy HTTP 403"
-    }
-  ],
+  "images": 119,
+  "errors": [],
   "feedsTried": 12,
   "articles": [
     {
@@ -267,6 +263,16 @@
       "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBZVE9rYkE4SGwybjBqd0VNZmZaTWJ0bXpXUVM1SWcxUFl2ZHBoYUt1YnYwLUpGZkNzQWhzZGVlYmVtMkpINGUyd0NJMFNlZEd6RG9FMmsyaFA3T3hNMWIzNEtnYWs3Ul8wYk9MY3FnOWFETjFvMUc0MVl6NWlUZw?oc=5\" target=\"_blank\"&gt;2026 ends with no government formed but Luxon back in talks&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Stuff&lt;/font&gt;",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZVE9rYkE4SGwybjBqd0VNZmZaTWJ0bXpXUVM1SWcxUFl2ZHBoYUt1YnYwLUpGZkNzQWhzZGVlYmVtMkpINGUyd0NJMFNlZEd6RG9FMmsyaFA3T3hNMWIzNEtnYWs3Ul8wYk9MY3FnOWFETjFvMUc0MVl6NWlUZw?oc=5",
       "source": "Stuff",
+      "publishedAt": "Wed, 30 Dec 2026 15:00:00 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "via": "rss",
+      "politicalLikely": true
+    },
+    {
+      "title": "Meet the newbies: Greens’ MP Craig Pauling takes his push for native species into the lion's den - The Post NZ",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlp5alFmTDM1N0JrYmYyMmVYUEhJblRfaVpHc1JsVnJmOS1URmxab1NfZlEwTDdOaEtCX2VVa19YQklsQjR2RkJHVVI0dUtXNFRKX0RTeTZRQllDTTRhaEtmR3ZQQ1NlRUZwZEFmZnFWQVlHTEJfMHZsT3hLUFFtWUhhV2J4dlNhOS1kd2U2WFNQZXMwR29NZGdsT2d6ZnE0WFVmNDJHYmwyS2xEQl92T1VRemluX2VGQ1pWYzBB?oc=5\" target=\"_blank\"&gt;Meet the newbies: Greens’ MP Craig Pauling takes his push for nat",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlp5alFmTDM1N0JrYmYyMmVYUEhJblRfaVpHc1JsVnJmOS1URmxab1NfZlEwTDdOaEtCX2VVa19YQklsQjR2RkJHVVI0dUtXNFRKX0RTeTZRQllDTTRhaEtmR3ZQQ1NlRUZwZEFmZnFWQVlHTEJfMHZsT3hLUFFtWUhhV2J4dlNhOS1kd2U2WFNQZXMwR29NZGdsT2d6ZnE0WFVmNDJHYmwyS2xEQl92T1VRemluX2VGQ1pWYzBB?oc=5",
+      "source": "The Post",
       "publishedAt": "Wed, 30 Dec 2026 15:00:00 GMT",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
@@ -958,7 +964,7 @@
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNSUJodjRpVGdHX2JNbVdvNDlKV1hFeDVRLXJMdkxudEw5S0xud3BZemQ2OUp2bzd4cm5HWkQ4QUctU3plckdiWmZwYzhCS1VJdExtajhYVzRrMTdTLXNRWjA3Q0lmNWhaRXdfcklaREZmYTd1SFRGN2NRMm51aGhiQTMxNVRJamx5ODNCdXpId2NaOTAyWHJuY2s5eDFiVkl2S1R6VTZkSWZBSWd4czFiaGl6NXJUVkM5ZzlHSU44ak5yWWRBd2tpWTUwbEUtdDJjT2FmRlRDa1RObmZqNjlXSThkME0tSkJEcGFpeGVOMVBXQzQ3S1UtbnM4YzVxNFdrOTVwdnQ0UWhoLXBQ?oc=5",
       "source": "NZ Herald",
       "publishedAt": "Wed, 24 Jul 2024 07:00:00 GMT",
-      "image": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
     },
@@ -1198,16 +1204,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWS1KNjFyN1E5QlFXTHZ3aEdGdGNmWFpMbXFTdFQyZ21EZ1ZZcWRsYnpyeHp5eW9TT055S1FzcFhReHY1ZzNMYW53NkRxUE9fUEkxLUNEamR3dEJONlE5SDUteHFqUUR0RkJheUp0QVNHWUZUNlFDWjY3NU5nYTQyTS1DYlk4ckpnMW9iZWNyN1luUFhuc3RQYldfeDg3d1JnSDNSNDIxZnk?oc=5",
       "source": "Stuff",
       "publishedAt": "Wed, 23 Dec 2026 23:13:04 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "via": "rss",
-      "politicalLikely": true
-    },
-    {
-      "title": "No Govt for Christmas: Luxon confirms ‘real progress’ but no deal done yet - NZ Herald",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNGc0b2ZSdGUzNDIxWW1aVG5sdk1SbEZGVDY0YWI1TFA4cFRiU1BQbmdNWFlTVzdyTGtsNWRNWk5YeUNYSzVxWmRLMDVrbC1Uby0wNUM3WDRCanJkdXZrNTNMMlB0M3lWQmFGbHhSQllMYkdFSGxoSmN1eVRRUUFIazZENnV4YmtYWXpmTk1zTEJBUW1Mb3pnNGtPVGNRanNIQm9UVDFpWm1EbVN2ODBzamJOV0F5cVZSMEFxSjlzT2doOTRJb19NeEE4ZzdxMDM4U3VTd2xza3NQRWZLMVZSaA?oc=5\" target=\"_blank\"&gt;No Govt for Christm",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNGc0b2ZSdGUzNDIxWW1aVG5sdk1SbEZGVDY0YWI1TFA4cFRiU1BQbmdNWFlTVzdyTGtsNWRNWk5YeUNYSzVxWmRLMDVrbC1Uby0wNUM3WDRCanJkdXZrNTNMMlB0M3lWQmFGbHhSQllMYkdFSGxoSmN1eVRRUUFIazZENnV4YmtYWXpmTk1zTEJBUW1Mb3pnNGtPVGNRanNIQm9UVDFpWm1EbVN2ODBzamJOV0F5cVZSMEFxSjlzT2doOTRJb19NeEE4ZzdxMDM4U3VTd2xza3NQRWZLMVZSaA?oc=5",
-      "source": "NZ Herald",
-      "publishedAt": "Wed, 23 Dec 2026 23:11:21 GMT",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "via": "rss",
       "politicalLikely": true
