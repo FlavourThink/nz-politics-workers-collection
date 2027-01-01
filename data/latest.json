@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T14:04:43.553Z",
+  "updatedAt": "2027-01-01T17:13:00.058Z",
   "news": {
-    "updatedAt": "2027-01-01T06:01:06.098Z",
+    "updatedAt": "2027-01-01T17:12:32.773Z",
     "count": 120,
     "articles": [
       {
@@ -240,7 +240,7 @@
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGtXOHROaXpUdnkzWHVFbmVDbHpPN1YyOXRCT3Fhd3dOSHJHVDY0OHc5MWhDRkNRNUZoOW45NkpXYkxmLWFxVTg5X0tIMWhwTllXS3l2Q0w5VWFyNjF0NF9lQzJrMHpVYy0tazY4UGZRSzNoUEJlQ19nSkhXdEFTdVdta0t4eG1yNlFWZGN5V1NSQXJqdjlpcjNmY2JyMFktZEo4R0hVRVM?oc=5",
         "source": "Stuff",
         "publishedAt": "Wed, 30 Dec 2026 17:22:41 GMT",
-        "image": null,
+        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
         "via": "rss",
         "politicalLikely": true
       },
@@ -250,7 +250,7 @@
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRS1sTTM0ZFRxUTQtR3JRLVNudUFNSURRVjFQX000dGJhc3dPdGJHWUVMUUs0NHNUaW1zejg0NVRLODlnMmFjVVdDMGNycHlLUEk5RmlZb1lQWDRsRU5SdWRIT1dSWXpyM0lkNzJoSHZUdDJGcFgxNVpEUmN3V3ZUcnBnMTlKMnRQZ3Jtd0hZR2pEU09wakRKOHUtUWZNeWVjQnlpUWxNY055YzNtdmhPTGZWVWFGbVNsRFl3?oc=5",
         "source": "NZ Herald",
         "publishedAt": "Wed, 30 Dec 2026 16:12:39 GMT",
-        "image": null,
+        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
         "via": "rss",
         "politicalLikely": true
       },
