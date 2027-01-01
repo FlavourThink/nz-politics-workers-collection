@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T21:16:10.162Z",
+  "updatedAt": "2027-01-01T06:01:22.544Z",
   "news": {
-    "updatedAt": "2026-12-31T21:15:40.038Z",
+    "updatedAt": "2027-01-01T06:01:06.098Z",
     "count": 120,
     "articles": [
       {
@@ -240,7 +240,7 @@
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGtXOHROaXpUdnkzWHVFbmVDbHpPN1YyOXRCT3Fhd3dOSHJHVDY0OHc5MWhDRkNRNUZoOW45NkpXYkxmLWFxVTg5X0tIMWhwTllXS3l2Q0w5VWFyNjF0NF9lQzJrMHpVYy0tazY4UGZRSzNoUEJlQ19nSkhXdEFTdVdta0t4eG1yNlFWZGN5V1NSQXJqdjlpcjNmY2JyMFktZEo4R0hVRVM?oc=5",
         "source": "Stuff",
         "publishedAt": "Wed, 30 Dec 2026 17:22:41 GMT",
-        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+        "image": null,
         "via": "rss",
         "politicalLikely": true
       },
@@ -250,7 +250,7 @@
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRS1sTTM0ZFRxUTQtR3JRLVNudUFNSURRVjFQX000dGJhc3dPdGJHWUVMUUs0NHNUaW1zejg0NVRLODlnMmFjVVdDMGNycHlLUEk5RmlZb1lQWDRsRU5SdWRIT1dSWXpyM0lkNzJoSHZUdDJGcFgxNVpEUmN3V3ZUcnBnMTlKMnRQZ3Jtd0hZR2pEU09wakRKOHUtUWZNeWVjQnlpUWxNY055YzNtdmhPTGZWVWFGbVNsRFl3?oc=5",
         "source": "NZ Herald",
         "publishedAt": "Wed, 30 Dec 2026 16:12:39 GMT",
-        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+        "image": null,
         "via": "rss",
         "politicalLikely": true
       },
@@ -265,9 +265,9 @@
         "politicalLikely": true
       },
       {
-        "title": "Meet the newbies: Greens’ MP Craig Pauling takes his push for native species into the lion's den - The Post NZ",
-        "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlp5alFmTDM1N0JrYmYyMmVYUEhJblRfaVpHc1JsVnJmOS1URmxab1NfZlEwTDdOaEtCX2VVa19YQklsQjR2RkJHVVI0dUtXNFRKX0RTeTZRQllDTTRhaEtmR3ZQQ1NlRUZwZEFmZnFWQVlHTEJfMHZsT3hLUFFtWUhhV2J4dlNhOS1kd2U2WFNQZXMwR29NZGdsT2d6ZnE0WFVmNDJHYmwyS2xEQl92T1VRemluX2VGQ1pWYzBB?oc=5\" target=\"_blank\"&gt;Meet the newbies: Greens’ MP Craig Pauling takes his push for nat",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlp5alFmTDM1N0JrYmYyMmVYUEhJblRfaVpHc1JsVnJmOS1URmxab1NfZlEwTDdOaEtCX2VVa19YQklsQjR2RkJHVVI0dUtXNFRKX0RTeTZRQllDTTRhaEtmR3ZQQ1NlRUZwZEFmZnFWQVlHTEJfMHZsT3hLUFFtWUhhV2J4dlNhOS1kd2U2WFNQZXMwR29NZGdsT2d6ZnE0WFVmNDJHYmwyS2xEQl92T1VRemluX2VGQ1pWYzBB?oc=5",
+        "title": "What price will Luxon pay for a deal? - The Post NZ",
+        "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9fM2t2TERMVk13OU1VUnhXSFM1bDN6UDBIM0JSU2ZfbVVQRWNvbWt6R0tmZjZ3OWNBemZDUlRqUHFueUcxRHJuLV9FYlV4YTFUTzJMN1BPQ2htTEQybVNJU2VQNWFQSlpNOTZjUDFmQ09xNzBBUzViWGtDNllXTUE?oc=5\" target=\"_blank\"&gt;What price will Luxon pay for a deal?&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;The Post NZ&lt;/font&gt;",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fM2t2TERMVk13OU1VUnhXSFM1bDN6UDBIM0JSU2ZfbVVQRWNvbWt6R0tmZjZ3OWNBemZDUlRqUHFueUcxRHJuLV9FYlV4YTFUTzJMN1BPQ2htTEQybVNJU2VQNWFQSlpNOTZjUDFmQ09xNzBBUzViWGtDNllXTUE?oc=5",
         "source": "The Post",
         "publishedAt": "Wed, 30 Dec 2026 15:00:00 GMT",
         "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
@@ -275,9 +275,9 @@
         "politicalLikely": true
       },
       {
-        "title": "What price will Luxon pay for a deal? - The Post NZ",
-        "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9fM2t2TERMVk13OU1VUnhXSFM1bDN6UDBIM0JSU2ZfbVVQRWNvbWt6R0tmZjZ3OWNBemZDUlRqUHFueUcxRHJuLV9FYlV4YTFUTzJMN1BPQ2htTEQybVNJU2VQNWFQSlpNOTZjUDFmQ09xNzBBUzViWGtDNllXTUE?oc=5\" target=\"_blank\"&gt;What price will Luxon pay for a deal?&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;The Post NZ&lt;/font&gt;",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fM2t2TERMVk13OU1VUnhXSFM1bDN6UDBIM0JSU2ZfbVVQRWNvbWt6R0tmZjZ3OWNBemZDUlRqUHFueUcxRHJuLV9FYlV4YTFUTzJMN1BPQ2htTEQybVNJU2VQNWFQSlpNOTZjUDFmQ09xNzBBUzViWGtDNllXTUE?oc=5",
+        "title": "Meet the newbies: Greens’ MP Craig Pauling takes his push for native species into the lion's den - The Post NZ",
+        "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlp5alFmTDM1N0JrYmYyMmVYUEhJblRfaVpHc1JsVnJmOS1URmxab1NfZlEwTDdOaEtCX2VVa19YQklsQjR2RkJHVVI0dUtXNFRKX0RTeTZRQllDTTRhaEtmR3ZQQ1NlRUZwZEFmZnFWQVlHTEJfMHZsT3hLUFFtWUhhV2J4dlNhOS1kd2U2WFNQZXMwR29NZGdsT2d6ZnE0WFVmNDJHYmwyS2xEQl92T1VRemluX2VGQ1pWYzBB?oc=5\" target=\"_blank\"&gt;Meet the newbies: Greens’ MP Craig Pauling takes his push for nat",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlp5alFmTDM1N0JrYmYyMmVYUEhJblRfaVpHc1JsVnJmOS1URmxab1NfZlEwTDdOaEtCX2VVa19YQklsQjR2RkJHVVI0dUtXNFRKX0RTeTZRQllDTTRhaEtmR3ZQQ1NlRUZwZEFmZnFWQVlHTEJfMHZsT3hLUFFtWUhhV2J4dlNhOS1kd2U2WFNQZXMwR29NZGdsT2d6ZnE0WFVmNDJHYmwyS2xEQl92T1VRemluX2VGQ1pWYzBB?oc=5",
         "source": "The Post",
         "publishedAt": "Wed, 30 Dec 2026 15:00:00 GMT",
         "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
